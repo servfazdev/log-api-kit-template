@@ -1,0 +1,1 @@
+--- Adicione aqui a sua trigger de acordo com sua necessidade
